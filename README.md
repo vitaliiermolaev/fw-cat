@@ -7,7 +7,7 @@ A BUSY Bar app that shows the latest open issues and pull requests in [busy-app/
 - Data comes from the GitHub REST API without a token, every 10 minutes.
 - OK shows the next item, Back closes the app.
 
-The app sits in the repository root, without `src/`: `main.js`, `appmeta/` and `animations/`.
+The app is in `src/`: `main.js`, `appmeta/` and `animations/`. Screenshots for the catalog are in `screenshots/`.
 
 ## Build and install
 
