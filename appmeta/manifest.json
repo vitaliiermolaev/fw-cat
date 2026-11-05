@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "id": "io.github.vitaliiermolaev.fw_cat",
+  "name": "FW Cat",
+  "version": "1.0.0",
+  "api_version": "27.14.0",
+  "author": "Vitalii Ermolaev",
+  "heap_size_kib": 256
+}
